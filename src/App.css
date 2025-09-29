@@ -1,0 +1,18 @@
+main{
+  background-color:rgb(158, 60, 22);
+  font-size: small;
+  color:rgb(64, 5, 5);
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 300px;
+  height: 200px;
+  border-radius: 20px;
+  margin-top: 60px;
+  margin-left: 150px;
+}
+
+.quadrado{
+  color:rgb(152, 42, 5);
+  background-color: rgb(173, 83, 23);
+}

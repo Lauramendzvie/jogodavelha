@@ -1,18 +1,83 @@
-main{
-  background-color:rgb(158, 60, 22);
-  font-size: small;
-  color:rgb(64, 5, 5);
+body {
+  background: #67d8f4;
+  min-height: 100vh;
+  display: flex;
   justify-content: center;
   align-items: center;
-  text-align: center;
-  width: 300px;
-  height: 200px;
-  border-radius: 20px;
-  margin-top: 60px;
-  margin-left: 150px;
+  font-family: Arial, sans-serif;
+  margin: 0;
 }
 
-.quadrado{
-  color:rgb(152, 42, 5);
-  background-color: rgb(173, 83, 23);
+.containerTabuleiro {
+  text-align: center;
+  background: rgba(34, 186, 220, 0.85);
+  padding: 50px;
+  border-radius: 1000px;
+  box-shadow: 0 4px 8px rgb(11, 167, 206);
+  width: 2000px;
+}
+
+.containerTabuleiro h1 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+.containerTabuleiro h2 {
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+  color: #e0f2f1;
+}
+
+.linha {
+  display: flex;
+  justify-content: center;
+}
+
+.quadrado {
+  width: 100px;
+  height: 100px;
+  margin: 4px;
+  border: 2px solid #ffffff;
+  border-radius: 6px;
+  background: #c3fbff;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.quadrado:hover {
+  background: #00eefa;
+  transform: scale(1.05);
+}
+
+.reiniciarJogo {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.btn-reiniciar {
+  background: #05698a;
+  color: #ffffff;
+  border: none;
+  padding: 15px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn-reiniciar:hover {
+  background: #037c9d;
+}
+
+.rodape {
+  margin-top: 30px;
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #a5d6a7;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
